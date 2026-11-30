@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "in.gyanrise.twa",
+        "sha256_cert_fingerprints": ["ED:65:C3:04:1E:51:26:4C:80:7A:3F:41:A9:98:46:6A:4F:4B:E8:80:19:B3:EA:16:54:F8:85:19:FD:A5:6F:EB"]
+      }
+    }]
