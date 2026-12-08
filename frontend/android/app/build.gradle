@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace "com.gyaanrise.app"
+    namespace "com.gyanrise.lms"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.gyaanrise.app"
+        applicationId "com.gyanrise.lms"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
