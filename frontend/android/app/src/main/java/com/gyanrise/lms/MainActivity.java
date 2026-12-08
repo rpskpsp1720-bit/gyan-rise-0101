@@ -1,4 +1,4 @@
-package com.gyanrise.lms;
+package com.gyaanrise.app;
 
 import android.os.Bundle;
 
