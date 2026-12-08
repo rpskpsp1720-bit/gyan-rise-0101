@@ -12,7 +12,7 @@ const LIVE_URL =
   'https://gyan-rise-0101.vercel.app';
 
 const config: CapacitorConfig = {
-  appId: 'com.gyaanrise.app',
+  appId: 'com.gyanrise.lms',
   appName: 'GYAN RISE',
   webDir: 'build',
   bundledWebRuntime: false,
